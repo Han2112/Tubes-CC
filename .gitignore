@@ -1,0 +1,15 @@
+# Abaikan folder database (karena ukurannya besar dan isinya data lokal)
+db_storage/
+user_data/
+student_data/
+
+# Abaikan file sampah Python
+__pycache__/
+*.py[cod]
+
+# Abaikan environment variables (jika nanti pakai .env)
+.env
+
+# Abaikan file sistem operasi
+.DS_Store
+Thumbs.db
