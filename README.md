@@ -2,6 +2,14 @@
 
 Sistem manajemen data siswa berbasis **Microservices** yang aman, terukur, dan modern. Proyek ini dibangun untuk memenuhi Tugas Besar mata kuliah Cloud Computing, dengan fitur lengkap mulai dari autentikasi JWT, manajemen role (Admin/User), hingga sinkronisasi data antar-service.
 
+Kelompok :
+- Raihan Ramadhan Setiawan
+- Muhammad Haikal Anwar
+- Naudal Fawwaz Munarto
+- Kevin Mahardika Zebua
+
+Login admin menggunakan "admin" dan password "admin123"
+
 ---
 
 ## Arsitektur Sistem
